@@ -3,18 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Minimalist Blog</title>
-  <!-- Paste <style> block here -->
+  <meta name="description" content="A clean, minimalist personal blog template built with semantic HTML and CSS.">
+  <title>The Life of Riley</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌈</text></svg>">
 </head>
 <body>
+
   <header>
     <div class="container header-inner">
-      <a href="#" class="site-title">My Blog</a>
-      <nav>
+<h1><center><i>Namaste, Bitches.</i>🙏</h1>  <br>    
+      <img src="images/TLOR" alt="Definition - The Life of Riley"></center>
+
+      
+      <nav aria-label="Primary Navigation">
         <ul>
-          <li><a href="#">Posts</a></li>
-          <li><a href="#">About</a></li>
-          <li><a href="#">Contact</a></li>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about">About</a></li>
+          <li><a href="#archive">Archive</a></li>
         </ul>
       </nav>
     </div>
@@ -22,17 +27,31 @@
 
   <main class="container">
     <article>
-      <div class="post-meta">November 28, 2026</div>
-      <h2 class="post-title"><a href="#">Getting Started with Dark Mode CSS</a></h2>
-      <p class="post-excerpt">A brief look into balancing contrast, border colors, and typography when designing interfaces on pure black backgrounds.</p>
-      <a href="#" class="read-more">Read more &rarr;</a>
+      <div class="post-meta">
+        <time datetime="2026-11-28">November 28, 2026</time> &middot; <span>4 min read</span>
+      </div>
+      <h2 class="post-title"><a href="post-2.html">Welcome</a></h2>
+      <p class="post-excerpt">
+To the madhouse..      </p>
+      <a href="post-2.html" class="read-more">read full post &rarr;</a>
+    </article>
+
+    <article>
+      <div class="post-meta">
+        <time datetime="2026-11-28">November 28, 2026</time> &middot; <span>5 second read</span>
+      </div>
+      <h2 class="post-title"><a href="post-1.html">Genesis</a></h2>
+      <p class="post-excerpt">
+And on the first day, God spoke and said "Let there be content"...      </p>
+      <a href="post-1.html" class="read-more">full post &rarr;</a>
     </article>
   </main>
 
   <footer>
     <div class="container">
-      &copy; 2026 My Blog. All rights reserved.
+      <p>&copy; R. Gould 2026. Built with clean HTML &amp; CSS.</p>
     </div>
   </footer>
+
 </body>
 </html>
