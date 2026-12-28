@@ -3,9 +3,11 @@ body {
   color: #ffffff;
 }
 h1 {
-    font-size: 8rem; /* 56px if base font is 16px */
+    font-size: 6rem; /* 56px if base font is 16px */
 }
-
+h2 {
+  font-size: 4rem;
+}
 a,
 a:visited,
 a:hover,
