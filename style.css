@@ -2,6 +2,9 @@ body {
   background-color: #000000;
   color: #ffffff;
 }
+h1 {
+    font-size: 3.5rem; /* 56px if base font is 16px */
+}
 
 a,
 a:visited,
