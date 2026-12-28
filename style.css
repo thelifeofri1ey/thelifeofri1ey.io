@@ -2,3 +2,10 @@ body {
   background-color: #000000;
   color: #ffffff;
 }
+
+a,
+a:visited,
+a:hover,
+a:active {
+  color: inherit; /* Matches the surrounding text color */
+}
