@@ -1,16 +1,16 @@
 body {
   background-color: #000000;
   color: #ffffff;
+  font-size: 3rem;
 }
+
 h1 {
     font-size: 6rem; /* 56px if base font is 16px */
 }
 h2 {
   font-size: 4rem;
 }
-body {
-  font-size: 3rem; /* 16px */
-}
+
 a,
 a:visited,
 a:hover,
